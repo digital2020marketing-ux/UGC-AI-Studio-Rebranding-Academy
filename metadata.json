@@ -1,0 +1,8 @@
+{
+  "name": "Remix UGC AI Studio \u0026 Rebranding Academy",
+  "description": "Portal interaktif panduan aplikasi AI UGC, tutorial video lengkap, studio generator prompt \u0026 skrip, serta solusi troubleshooting hosting \u0026 blank screen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
